@@ -1,0 +1,87 @@
+# Miscellaneous
+
+# VS Code settings (optional - uncomment to keep local launch configs out of VCS)
+# .vscode/
+
+# Local build/tool directories
+.gradle/
+/.idea/
+
+# Android
+**/local.properties
+**/android/local.properties
+**/android/**/local.properties
+**/android/*.keystore
+*.jks
+
+# Keystore and credentials
+*.keystore
+key.properties
+keystore.properties
+release-key.properties
+
+# Google services
+android/app/google-services.json
+ios/GoogleService-Info.plist
+
+# iOS build
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+
+# Xcode
+.buildlog/
+.history
+.svn/
+
+# macOS
+.swiftpm/
+
+# Linux/Windows build artifacts
+migrate_working_dir/
+
+# IntelliJ related
+
+# Flutter/Dart tool files
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# Secrets and environment files
+# The .vscode folder contains launch configuration and tasks you configure in
+# VS Code which you may wish to be included in version control, so this line
+# is commented out by default.
+#.vscode/
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+# Fastlane
+/build/
+/coverage/
+
+# Symbolication related
+app.*.symbols
+# Misc sensitive
+
+# Obfuscation related
+app.*.map.json
+
+# Android Studio will place build artifacts here
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+#env files
+.env_dev
+.env_prod
+.env_stage
